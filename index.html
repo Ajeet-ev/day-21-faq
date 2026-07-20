@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <section class="faq-section">
+       <h1>Frequently Asked Questions</h1>
+       <p>We have answered the most common questions.
+    </p>
+ <div class="faq">
+    <div class="faq-container">
+           <button class="question">what is Html?</button>
+           <p class="ans">html stand for hypertext markup language</p>
+    </div>
+</div>
+<div class="faq">
+    <div class="faq-container">
+           <button class="question">what is Css?</button>
+           <p class="ans">css stand for cascanding style sheet</p>
+    </div>
+</div>
+<div class="faq">
+    <div class="faq-container">
+           <button class="question">what is Javascript?</button>
+           <p class="ans">javascript is use for make website dynamic</p>
+    </div>
+</div>
+<div class="faq">
+    <div class="faq-container">
+           <button class="question">what is react?</button>
+           <p class="ans">react is a javascript librery for make ui using compnent</p>
+    </div>
+</div>
+    </section>
+
+
+    <script>
+        let questions = document.querySelectorAll(".question");
+        let ans = document.querySelector(".ans");
+
+       questions.forEach((question)=>{
+          question.addEventListener("click",()=>{
+             const ans = question.nextElementSibling;
+             ans.classList.toggle("active")
+          })
+       })
+    </script>
+</body>
+</html>
